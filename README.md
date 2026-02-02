@@ -1,2 +1,2 @@
 # onselnaparom
-Small large language model with Japanese gramar like tokenization.
+A CPU for NOR operations in RAM.
